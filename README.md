@@ -15,6 +15,4 @@
     src/types       Trip, Vehicle, Booking
     src/assets      pictures (WebP)
 
-## Owner edits
-Open `src/lib/content.ts`. Change `price: 0` to digits only, for example `price: 4500`.
-Set `active: false` to hide a trip or vehicle.
+##
